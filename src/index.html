@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quote of the Day</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Quote of the Day</h1>
+
+      <figure aria-live="polite" aria-atomic="true">
+        <blockquote id="quote-text"></blockquote>
+        <figcaption id="quote-author"></figcaption>
+      </figure>
+
+      <div class="actions">
+        <button type="button" id="new-quote">New quote</button>
+        <button type="button" id="favorite" aria-pressed="false">
+          <span class="star" aria-hidden="true"></span>Favorite
+        </button>
+      </div>
+
+      <p id="storage-notice" role="status"></p>
+
+      <details id="favorites">
+        <summary>Favorites (<span id="favorites-count">0</span>)</summary>
+        <p id="favorites-empty">
+          No favorites yet. Press “Favorite” under a quote to keep it here.
+        </p>
+        <ul id="favorites-list"></ul>
+      </details>
+    </main>
+  </body>
+</html>

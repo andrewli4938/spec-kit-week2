@@ -1,0 +1,25 @@
+{
+  "name": "quote-of-the-day",
+  "version": "1.0.0",
+  "description": "A static page that shows a random quote and remembers your favorites",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1 --directory src",
+    "test": "node --test --experimental-test-coverage --test-coverage-include=\"src/**/*.js\" --test-coverage-lines=80 \"tests/**/*.test.js\"",
+    "lint": "eslint --max-warnings 0 src tests eslint.config.js",
+    "format": "prettier --write src tests .github/workflows package.json eslint.config.js README.md",
+    "format:check": "prettier --check src tests .github/workflows package.json eslint.config.js README.md",
+    "check": "npm run lint && npm run format:check && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "jsdom": "29.1.1",
+    "prettier": "3.10.2"
+  }
+}
